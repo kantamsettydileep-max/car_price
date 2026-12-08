@@ -57,13 +57,14 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Keep the CSV in the same folder as this Python file.
-csv_path = Path(__file__).with_name("D:\car_price_prediction.csv")
+
+DATA_PATH = Path(__file__).parent / "car_price_prediction.csv"
 
 try:
-    df = pd.read_csv("D:\car_price_prediction.csv")
+    df = pd.read_csv(DATA_PATH)
 except FileNotFoundError:
     st.error(
-        f"Can't find the dataset: {csv_path.name}. "
+        f"Can't find the dataset: {DATA_PATH.name}. "
         "Put the CSV in the same folder as car.py and include it in your deployment."
     )
     st.stop()
