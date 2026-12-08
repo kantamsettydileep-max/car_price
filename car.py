@@ -60,7 +60,7 @@ st.markdown("""
 csv_path = Path(__file__).with_name(r"D:\car_price_prediction\car_price_prediction_ (1).csv")
 
 try:
-    df = pd.read_csv(csv_path)
+    df = pd.read_csv(r"D:\car_price_prediction\car_price_prediction_ (1).csv")
 except FileNotFoundError:
     st.error(
         f"Can't find the dataset: {csv_path.name}. "
