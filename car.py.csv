@@ -1,0 +1,8 @@
+# CSV file must be in the same GitHub folder as car.py
+csv_path = Path(__file__).parent / "_ (1).csv"
+
+try:
+    df = pd.read_csv(csv_path)
+except FileNotFoundError:
+    st.error("Can't find _ (1).csv. Upload it to the same GitHub folder as car.py.")
+    st.stop()
