@@ -57,7 +57,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Keep the CSV in the same folder as this Python file.
-csv_path = Path(__file__).with_name("car_price_prediction_ (1).csv")
+csv_path = Path(__file__).with_name(r"D:\car_price_prediction\car_price_prediction_ (1).csv")
 
 try:
     df = pd.read_csv(csv_path)
